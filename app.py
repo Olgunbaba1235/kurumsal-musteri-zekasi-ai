@@ -121,8 +121,6 @@ st.markdown("""
     <div class="contact-row">
         <span class="badge-item">👨‍💻 Lead AI Developer: Olgun Dağdelen</span>
         <a class="badge-item" href="mailto:olgundagdelen46@gmail.com">📧 olgundagdelen46@gmail.com</a>
-        <a class="badge-item" href="tel:+905439322372">📞 +90 543 932 23 72</a>
-        <a class="badge-item" href="https://wa.me/905439322372" target="_blank">💬 WhatsApp İletişim</a>
         <span class="badge-item">🎓 Danışman: Öğr. Gör. Ümit Bulut</span>
     </div>
 </div>
